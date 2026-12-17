@@ -1,0 +1,4 @@
+Привет от Nurmatov!
+Это сообщение от пользователя student 
+Сообщение находится в директории /home/student/nurmatov/network_lab
+Сегодняшняя дата: Wed Dec 16 17:43:31 MSK 2026
